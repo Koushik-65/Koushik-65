@@ -11,7 +11,7 @@
 ---
 
 <div align="center">
-  🎓 <b>Sophomore in Computer Engineering & Honors College</b> @ <i>The University of Texas at Arlington</i><br/>
+  🎓 <b>Sophomore in Computer Engineering</b> @ <i>The University of Texas at Arlington</i><br/>
   🧠 Passionate about <b>Computer Architecture, Embedded Intelligence & Hardware–Software Co-Design</b><br/>
   🔬 Research interests in <b>RFID Localization, Intelligent Sensing & Cyber-Physical Systems</b><br/>
   💻 Current project portfolio: <a href="https://github.com/Koushik-65/Bare-Metal-STM32-Memory-Allocator">Bare-Metal Memory Allocator</a> & <a href="https://github.com/Koushik-65/EchoNav">EchoNav</a><br/>
